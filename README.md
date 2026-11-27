@@ -24,4 +24,4 @@ Raw and processed patient datasets are excluded from this repository to respect 
 ## Citation
 If you use this code or pipeline in your research, please cite this repository using the Zenodo DOI below:
 
-> Sujan, S. R. (2026). *Code for: An Explainable Machine Learning Approach for Robust Heart Disease Prediction Across Multiple Clinical Datasets*. Zenodo. `[Insert Zenodo DOI Link After Release]`
+> Sujan, S. R. (2026). *Code for: An Explainable Machine Learning Approach for Robust Heart Disease Prediction Across Multiple Clinical Datasets*. Zenodo. `[https://doi.org/10.5281/zenodo.24601878]
